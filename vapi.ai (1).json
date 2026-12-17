@@ -1,0 +1,54 @@
+{
+    "company_domain": "vapi.ai",
+    "company_overview": "Vapi provides a platform for building, deploying, and improving voice agents quickly. It offers enterprise‑grade orchestration, real‑time monitoring, and scalable infrastructure for high‑volume call centers.",
+    "target_audience": [
+        "builders",
+        "early‑stage teams",
+        "scaling teams",
+        "enterprises"
+    ],
+    "contact_points": [
+        "1-844-HEY-VAPI"
+    ],
+    "leadership": [],
+    "confidence_score": 0.6,
+    "sources": [
+        "https://vapi.ai/pricing",
+        "https://vapi.ai"
+    ],
+    "linkedin_candidates": [
+        {
+            "person_name": "Kwindla Hultman Kramer",
+            "company": "vapi.ai",
+            "title": "Kamenee Arumugam - Planet | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/kamenee",
+            "snippet": "That's why I'm thrilled to introduce Embed Coach AI – a project born from my learning journey in the Voice Agents course by Kwindla Hultman Kramer & Shawn swyx W, and as an entry for the exciting Vapi Build Challenge! What is Embed Coac...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Jordan Dearsley",
+            "company": "vapi.ai",
+            "title": "Jordan D. - Founder, CEO @ Vapi | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/jordandearsley",
+            "snippet": "Mar 18, 2018 · Alejandro Maza runs AI and product at Kavak.com, Mexico’s first unicorn and the largest used-car platform in Latin America. He told this story at Vapi Con last week, and the CTO of one of our top...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        }
+    ],
+    "founder_discovery": [
+        {
+            "name": "Kwindla Hultman Kramer",
+            "role": "Co-Founder",
+            "evidence": "Co-Founder & CEO at Vapi AI",
+            "source_url": "https://vapi.ai/blog/the-frontier-voice-ai-summit-is-back-heres-whos-coming"
+        },
+        {
+            "name": "Jordan Dearsley",
+            "role": "Co-Founder",
+            "evidence": "Co-Founder of Vapi AI",
+            "source_url": "https://voice-ai-newsletter.krisp.ai/p/challenges-and-use-cases-of-voice"
+        }
+    ],
+    "status": "success"
+}

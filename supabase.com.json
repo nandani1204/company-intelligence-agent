@@ -1,0 +1,23 @@
+{
+    "company_domain": "supabase.com",
+    "company_overview": "Supabase is an open-source Firebase alternative that provides a Postgres database with built-in authentication, real-time data, and edge functions. It enables developers to build and scale applications quickly, starting from a free tier and scaling to enterprise-level workloads.",
+    "target_audience": [
+        "developers",
+        "tech teams building web and mobile applications",
+        "hobby projects",
+        "enterprise-scale workloads"
+    ],
+    "contact_points": [],
+    "leadership": [],
+    "confidence_score": 0.7,
+    "sources": [
+        "https://supabase.com/about",
+        "https://supabase.com/company",
+        "https://supabase.com/contact/sales",
+        "https://supabase.com/pricing",
+        "https://supabase.com"
+    ],
+    "linkedin_candidates": [],
+    "founder_discovery": [],
+    "status": "success"
+}

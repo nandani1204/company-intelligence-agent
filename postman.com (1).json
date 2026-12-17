@@ -1,0 +1,171 @@
+{
+    "company_domain": "postman.com",
+    "company_overview": "Postman is an API platform for building and using APIs. It simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+    "target_audience": [
+        "individual developers",
+        "API teams",
+        "enterprises"
+    ],
+    "contact_points": [
+        "info-jp@postman.com",
+        "info@postman.com"
+    ],
+    "leadership": [
+        {
+            "name": "Abhinav Asthana",
+            "role": "CEO and co-founder",
+            "linkedin_url": ""
+        },
+        {
+            "name": "Ankit Sobti",
+            "role": "Co-founder",
+            "linkedin_url": ""
+        },
+        {
+            "name": "Abhijit Kane",
+            "role": "Co-founder",
+            "linkedin_url": ""
+        }
+    ],
+    "confidence_score": 0.8,
+    "sources": [
+        "https://postman.com/about",
+        "https://postman.com/about-us",
+        "https://postman.com/company",
+        "https://postman.com/team",
+        "https://postman.com/leadership",
+        "https://postman.com/contact",
+        "https://postman.com/pricing",
+        "https://postman.com"
+    ],
+    "linkedin_candidates": [
+        {
+            "person_name": "Abhinav Asthana",
+            "company": "postman.com",
+            "title": "Abhinav Asthana - CEO and Founder at Postman | LinkedIn Ankit Sobti - Postman | LinkedIn Goutham Aj - Senior IT Systems Administrator | Workplace ... Arjun Singh - Product Leader @ Postman | ISB Hyderabad ... Philip Mackie – Hamburg, Hamburg, Deutschland | Berufliches ... Philip Mackie - Hamburg, Hamburg, Germany | Professional ... Grant King - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+            "snippet": "View Abhinav Asthana ’s profile on LinkedIn, a professional community of 1 billion members. We're partnering with Postman to help enterprises ship agents to production. 40M developers build on Postman . Its Agent Stack covers how agents reach your APIs: credentials, gateway, runtime,... Currently at Postman , I manage and support India IT operations across end-user computing, office technology infrastructure, workplace systems, and operational continuity while collaborating... With SCIM, efficiently deploy Postman at scale across your organization and manage users via your identity provider or the Postman SCIM API....more. With our 🆕 SCIM integration, managing large... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Postman Private Cloud (PPC) is a dedicated, single-tenant deployment that Postman manages on your behalf. It’s built for regulated and enterprise organizations that need greater control over...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhinav Asthana",
+            "company": "postman.com",
+            "title": "Ankit Sobti - Postman | LinkedIn Goutham Aj - Senior IT Systems Administrator | Workplace ... Arjun Singh - Product Leader @ Postman | ISB Hyderabad ... Philip Mackie – Hamburg, Hamburg, Deutschland | Berufliches ... Philip Mackie - Hamburg, Hamburg, Germany | Professional ... Grant King - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+            "snippet": "We're partnering with Postman to help enterprises ship agents to production. 40M developers build on Postman . Its Agent Stack covers how agents reach your APIs: credentials, gateway, runtime,... Currently at Postman , I manage and support India IT operations across end-user computing, office technology infrastructure, workplace systems, and operational continuity while collaborating... With SCIM, efficiently deploy Postman at scale across your organization and manage users via your identity provider or the Postman SCIM API....more. With our 🆕 SCIM integration, managing large... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Postman Private Cloud (PPC) is a dedicated, single-tenant deployment that Postman manages on your behalf. It’s built for regulated and enterprise organizations that need greater control over...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhinav Asthana",
+            "company": "postman.com",
+            "title": "Goutham Aj - Senior IT Systems Administrator | Workplace ... Arjun Singh - Product Leader @ Postman | ISB Hyderabad ... Philip Mackie – Hamburg, Hamburg, Deutschland | Berufliches ... Philip Mackie - Hamburg, Hamburg, Germany | Professional ... Grant King - Postman | LinkedIn",
+            "linkedin_url": "https://in.linkedin.com/in/goutham-aj-543472194",
+            "snippet": "Currently at Postman , I manage and support India IT operations across end-user computing, office technology infrastructure, workplace systems, and operational continuity while collaborating... With SCIM, efficiently deploy Postman at scale across your organization and manage users via your identity provider or the Postman SCIM API....more. With our 🆕 SCIM integration, managing large... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Postman Private Cloud (PPC) is a dedicated, single-tenant deployment that Postman manages on your behalf. It’s built for regulated and enterprise organizations that need greater control over...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhinav Asthana",
+            "company": "postman.com",
+            "title": "Arjun Singh - Product Leader @ Postman | ISB Hyderabad ... Philip Mackie – Hamburg, Hamburg, Deutschland | Berufliches ... Philip Mackie - Hamburg, Hamburg, Germany | Professional ... Grant King - Postman | LinkedIn",
+            "linkedin_url": "https://in.linkedin.com/in/arjunsinghisb",
+            "snippet": "With SCIM, efficiently deploy Postman at scale across your organization and manage users via your identity provider or the Postman SCIM API....more. With our 🆕 SCIM integration, managing large... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Agent Mode is a conversational agent that is connected to all the tooling that you can access in Postman - like sending requests, making collections, writing tests, and more. It can actually do... Postman Private Cloud (PPC) is a dedicated, single-tenant deployment that Postman manages on your behalf. It’s built for regulated and enterprise organizations that need greater control over...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Ankit Sobti",
+            "company": "postman.com",
+            "title": "Ankit Sobti - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+            "snippet": "View Ankit Sobti ’s profile on LinkedIn, a professional community of 1 billion members. Ankit Sobti reposted this. Postman is now natively available in your favorite coding agent!",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Ankit Sobti",
+            "company": "postman.com",
+            "title": "Shamasis Bhattacharya - Postman | LinkedIn",
+            "linkedin_url": "https://in.linkedin.com/in/shamasis",
+            "snippet": "I’m a maker at heart, passionate about incubating software products — especially… · Experience: Postman · Location: Bengaluru · 500+ connections on LinkedIn.",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Ankit Sobti",
+            "company": "postman.com",
+            "title": "Austin Rowland - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/austinrowland",
+            "snippet": "Highly recommend this read into how Ankit Sobti and our Forward Deployed Engineering team built Postman 's Agentic Operating System.",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Ankit Sobti",
+            "company": "postman.com",
+            "title": "Sarabmeet Kallar - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/sarabmeet-kallar-17b15a33",
+            "snippet": "Today, I lead Postman ’s self-serve business, owning product, revenue targets… · Experience: Postman · Education: University of Pennsylvania - The Wharton School · Location...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Ankit Sobti",
+            "company": "postman.com",
+            "title": "John Scorzelli - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/johnscorzelli",
+            "snippet": "· Experience: Postman · Education: Bryant University · Location: Greater Boston · 500+ connections on LinkedIn. View John Scorzelli’s profile on LinkedIn, a professional community of 1...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhijit Kane",
+            "company": "postman.com",
+            "title": "Aidan Pilon - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/aidanpilon",
+            "snippet": "· Experience: Postman · Education: Clemson University · Location: Austin · 500+ connections on LinkedIn. View Aidan Pilon’s profile on LinkedIn, a professional community of 1 billion...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhijit Kane",
+            "company": "postman.com",
+            "title": "Piyush Daga - Postman | LinkedIn",
+            "linkedin_url": "https://in.linkedin.com/in/piyushdaga5",
+            "snippet": "Pouring my… · Experience: Postman · Education: Dayananda Sagar College of Engineering, BANGALORE · Location: Bengaluru · 500+ connections on LinkedIn.",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhijit Kane",
+            "company": "postman.com",
+            "title": "Preetham M - Postman | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/preetham-m",
+            "snippet": "· Experience: Postman · Education: Indian Institute of Management, Calcutta · Location: San Francisco Bay Area · 500+ connections on LinkedIn. View Preetham M’s profile on...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhijit Kane",
+            "company": "postman.com",
+            "title": "Pamela Gilmour - Codeword | LinkedIn",
+            "linkedin_url": "https://www.linkedin.com/in/pamela-gilmour",
+            "snippet": "Today marks the launch of the new Postman API Platform, and we've got lots of news and improvements that we can't wait to tell you about.",
+            "source": "DuckDuckGo search",
+            "verified": false
+        },
+        {
+            "person_name": "Abhijit Kane",
+            "company": "postman.com",
+            "title": "Ashish Gupta - Postman | LinkedIn",
+            "linkedin_url": "https://in.linkedin.com/in/a1gupta",
+            "snippet": "Experience: Postman · Education: National Institute of Technology Karnataka · Location: Bangalore Urban · 500+ connections on LinkedIn. View Ashish Gupta’s profile on LinkedIn...",
+            "source": "DuckDuckGo search",
+            "verified": false
+        }
+    ],
+    "founder_discovery": [],
+    "status": "success"
+}
